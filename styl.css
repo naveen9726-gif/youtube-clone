@@ -1,0 +1,27 @@
+ .font-verdana{
+    font-family:Verdana;
+    font-size:28px;
+    font-height:25px;
+    font-weight:bold;
+  }
+  .font-verd{
+    font-size:18px;
+    height:8px;
+    color:gray;
+    margin-bottom:30px;
+  }
+  .font-text{
+    font-size:18px;
+    height:8px;
+    width:260px;
+    margin-bottom:50px;
+  }
+  .get-button{
+    background-color: green;
+    border-radius:6px;
+    height:29px;
+    width:120px;
+    color:rgb(247, 245, 245);
+    border:none;
+    
+  }

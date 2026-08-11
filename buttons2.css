@@ -1,0 +1,82 @@
+.req-button{
+    background-color: black;
+    color: white;
+    height: 43px;
+    width: 112px;
+    cursor:pointer;
+    transition: opacity 1s;
+    margin-right: 9px;
+    margin-bottom: 13px;
+  }
+  .req-button:hover{
+    opacity: 0.8;
+  }
+  .add-button{
+    background-color:orange;
+    color:black;
+    border-radius:14px;
+    height:37px;
+    width:170px;
+    border:none;
+    cursor:pointer;
+    margin-right:8px;
+    transition:opacity 1s;
+  }
+  .add-button:hover{
+    opacity:0.8;
+  }
+  .add-button:active{
+    opacity:1;
+  }
+  .sig-button{
+    background-color: green;
+    color:white;
+    border:none;
+    height:35px;
+    width: 78px;
+    border-radius: 9px;
+    transition:opacity 1s;
+  }
+  .sig-button:hover{
+    opacity:0.7;
+  }
+  .get-button{
+    background-color: purple;
+    color:white;
+    height:39px;
+    width:108px;
+    border-radius: 3px;
+    border:none;
+    cursor:pointer;
+    margin-right:8px;
+  }
+  .get-button:hover{
+    opacity:0.8;
+  }
+  .dow-button{
+    color:black;
+    height:39px;
+    width:108px;
+    border-radius:3px;
+    cursor:pointer;
+    transistion:background-color:black;
+  }
+  .dow-button:hover{
+    background-color:gray;
+    color:white;
+    border:gray;
+  }
+  .app-button{
+    background-color:blue;
+    color:white;
+    cursor:pointer;
+    border-radius:12px;
+    border:none;
+    height:32px;
+    width:250px;
+    
+  }
+  .app-button:hover{
+  opacity:0.7;
+    
+  }
